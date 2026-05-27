@@ -1,0 +1,16 @@
+# Dependências do Node.js
+backend/node_modules/
+node_modules/
+
+# Arquivos de Variáveis de Ambiente (Segurança)
+backend/src/.env
+.env
+
+# Arquivos de Log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
